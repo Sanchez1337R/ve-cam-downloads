@@ -1,6 +1,6 @@
-# VE Cam Downloads
+# MNS NVR & VE Cam Downloads
 
-Official download website and release hub for **VE Cam**.
+Official download website and release hub. **MNS NVR (Marine NVR Solutions)** is the next-generation native NVR product. Android v0.3.88 is a development preview; Google Play release preparation is pending. Existing **VE Cam** platform downloads and support remain available for compatible VE Cam NVR systems. Do not advertise MNS release availability until the relevant release is verified.
 
 ## Live website
 
